@@ -15,15 +15,17 @@
 
 ## Current Skills
 
-- Python — 50%
-- Linux / Bash — 40%
-- Git / GitHub — 50%
+Python          50%
+
+Linux / Bash    40%
+
+Git / GitHub    50%
 
 ---
 
 ## Learning Roadmap
 
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my learning plan.
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
 
 ## Progress Tracker
 
